@@ -1,4 +1,4 @@
-<DOCTYPE>声明必须是HTML的第一行，位于<html>标签之前。
+# <DOCTYPE>声明必须是HTML的第一行，位于<html>标签之前。
 <DOCTYPE>声明不是html标签；它是指示浏览器关于页面使用哪个HTML版本进行编写的指令。
 在HTML4.01中，<!DOCTYPE>声明引用DTD，因为HTML4.01基于SGML。DTD规定了标记语言的规则，这样浏览器才能正确呈现内容。
 HTML5不基于SGML，所以不需要引用DTD。
